@@ -34,7 +34,7 @@ Reproduces this if `checked` is `false`, `true` or `null`, respectively:
 \
 <img width=550 src="https://docs.microsoft.com/en-us/windows/uwp/design/controls-and-patterns/images/templates-checkbox-states-default.png" />
 
-## ToggleSwitch
+## Toggle Switch
 
 To create a toggle, you can use the `ToggleSwitch` widget
 
@@ -53,7 +53,7 @@ Reproduces this if `checkes` is `true` or `false`, respectively:
 Learn more:
   - [Choosing between ToggleSwitch and Checkbox](https://docs.microsoft.com/en-us/windows/uwp/design/controls-and-patterns/toggles#choosing-between-toggle-switch-and-check-box)
 
-## RadioButton
+## Radio Button
 
 To create a radio button, use the `RadioButton` Widget
 
