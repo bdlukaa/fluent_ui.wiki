@@ -24,8 +24,13 @@
   </p>
 </div>
 
-| Title                                          | Description                                                                     |
-| ---------------------------------------------- | ------------------------------------------------------------------------------- |
-| [Design basics](design-basics)                 | An introduction to app design and the Fluent Design System.                     |
-| [Controls and patterns](controls-and-patterns) | All the UI building blocks you need, from radio buttons to navigation controls. |
-| [Theming and styling](theming)                 | Make your app stand out with color, typography, acrylic, and reveal.            |
+## Design basics
+An introduction to app design and the Fluent Design System.
+
+- [Overview](https://docs.microsoft.com/en-us/windows/uwp/design/basics/)
+  - [Navigation basics](https://docs.microsoft.com/en-us/windows/uwp/design/basics/navigation-basics)
+  - [Command basics](https://docs.microsoft.com/en-us/windows/uwp/design/basics/commanding-basics)
+  - [Content basics](https://docs.microsoft.com/en-us/windows/uwp/design/basics/content-basics)
+
+| [Next: Control and patterns](controls-and-patters) |
+| -------------------------------------------------- |
