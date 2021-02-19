@@ -2,7 +2,7 @@ The Widgets Library with all the options of controls you may need to use.
 
 ### Layout Widgets
 
-- [Scaffold]
+- [Scaffold](Scaffold-control)
 
 ### Inputs
 
