@@ -1,4 +1,4 @@
-[Home](#home)
+- [Home](#home)
 ### [Design basics](https://docs.microsoft.com/en-us/windows/uwp/design/basics/)
 - [Overview](design-basics)
 ### [Controls and patters](https://docs.microsoft.com/en-us/windows/uwp/design/controls-and-patterns/)
